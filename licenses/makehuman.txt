@@ -1,0 +1,8 @@
+MakeHuman: the player's hand (mesh, bones, weights and skin)
+https://static.makehumancommunity.org/  https://github.com/makehumancommunity/mpfb2
+Released under Creative Commons CC0 1.0 Universal (public domain dedication).
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Base mesh hm08 and its default rig: the MakeHuman team.
+Skin "Aksel": Mindfront, from the asset pack Skins 02 (CC0).
+backend/hand/extract.mjs cuts out the right hand and packs it into assets/hand.
