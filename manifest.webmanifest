@@ -1,0 +1,23 @@
+{
+  "name": "大发 & 咪咪",
+  "short_name": "大发咪咪",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#453c2e",
+  "theme_color": "#453c2e",
+  "icons": [
+    {
+      "src": "icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
