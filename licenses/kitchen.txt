@@ -1,0 +1,32 @@
+Models and textures in the kitchen
+
+Everything below is from Poly Haven and in the public domain under Creative Commons Zero (CC0 1.0):
+https://creativecommons.org/publicdomain/zero/1.0/ and https://polyhaven.com/license
+No credit is required. It is given here with thanks. The models were simplified, fitted to the kitchen and put into one file (kitchen/props.bin). The license was checked on 31 December 2026.
+
+- Electric Stove by Kuutti Siitonen
+  https://polyhaven.com/a/electric_stove
+- Painted Wooden Stool by Kirill Sannikov
+  https://polyhaven.com/a/painted_wooden_stool
+- Potted Plant 04 by James Ray Cock
+  https://polyhaven.com/a/potted_plant_04
+- Long Life Food by Mia Pecina Zorko
+  https://polyhaven.com/a/long_life_food
+- Wicker Basket 02 by Kuutti Siitonen
+  https://polyhaven.com/a/wicker_basket_02
+- Jug 01 by Kuutti Siitonen
+  https://polyhaven.com/a/jug_01
+- Brass Pan 01 by Rico Cilliers
+  https://polyhaven.com/a/brass_pan_01
+- Wooden Bowl 02 by Kuutti Siitonen
+  https://polyhaven.com/a/wooden_bowl_02
+- Wooden Spoon by Ronnie Barter
+  https://polyhaven.com/a/wooden_spoon
+- Yellow Onion by Kuutti Siitonen
+  https://polyhaven.com/a/yellow_onion
+- Interior Tiles by Charlotte Baglioni
+  https://polyhaven.com/a/interior_tiles
+- Long White Tiles by Jenelle van Heerden, Sergej Majboroda
+  https://polyhaven.com/a/long_white_tiles
+- Oak Wood Planks by Dimitrios Savva
+  https://polyhaven.com/a/oak_wood_planks
