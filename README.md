@@ -4,12 +4,12 @@
 
 [![大发和咪咪在笼子里 · Dafa and Mimi in their cage](preview.jpg)](https://yunfeixie233.github.io/dafa-mimi/)
 
-两只小花枝鼠在自己的小窝里过日子。喂食、抚摸、陪它们玩，想先做什么都行。手机和电脑都能玩，不用注册，也不用下载。
+两只小花枝鼠在自己的小窝里过日子。喂食、抚摸、陪它们玩，或者一起往垫料里挖宝，想先做什么都行。手机和电脑都能玩，不用注册，也不用下载。
 
-Two little fancy rats live their own lives in a small 3D cage. Feed, pet and play with them in any order, on a phone or a computer. There is nothing to install and no account.
+Two little fancy rats live their own lives in a small 3D cage. Feed, pet and play with them, or dig for treasure together, in any order, on a phone or a computer. There is nothing to install and no account.
 
 - 需要支持 WebGL 2 的新版浏览器。 Needs a current browser with WebGL 2.
-- 游戏全部在你的浏览器里运行，不向任何服务器发送数据。成就、语言、声音和音乐设置只存在你自己的浏览器里。 The whole game runs in your browser and sends no data anywhere. Achievements, language, sound and music settings stay in your own browser.
+- 游戏全部在你的浏览器里运行，不向任何服务器发送数据。进度、成就和设置只存在你自己的浏览器里。 The whole game runs in your browser and sends no data anywhere. Progress, achievements and settings stay in your own browser.
 
 This repository holds the published game only. `index.html` is the complete game in one file. `audio` holds its sounds and music, which load after it.
 
