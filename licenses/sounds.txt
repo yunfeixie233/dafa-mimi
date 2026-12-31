@@ -1,0 +1,35 @@
+Sounds and music
+
+Every recording below is in the public domain under Creative Commons Zero (CC0 1.0):
+https://creativecommons.org/publicdomain/zero/1.0/
+No credit is required. It is given here with thanks. The recordings were cut, filtered, made equally loud and compressed for this game. The licenses were checked on 31 December 2026.
+
+Music
+- "A Small Fire Will Do (Calming Loop)" by Trex0n (audio/fire.mp3)
+  https://opengameart.org/content/a-small-fire-will-do-calming-loop
+- "Children's Game Music 3 - Home" by heartade (audio/home.mp3)
+  https://opengameart.org/content/childrens-game-music-3-home
+- "Forget Me Not" by Kistol (audio/forget.mp3)
+  https://opengameart.org/content/forget-me-not
+
+Short sounds (all in audio/sounds.mp3)
+- Marimba, folk harp, hand chimes, ocarina, cajon and woodblock: Versilian Community Sample Library by Versilian Studios
+  https://github.com/sgossner/VCSL
+- Cloth, footsteps and a book put down: 50 RPG Sound Effects by Kenney (kenney.nl)
+  https://opengameart.org/content/50-rpg-sound-effects
+- Soft drops: Interface Sounds by Kenney (kenney.nl)
+  https://opengameart.org/content/interface-sounds
+- Paper, used for bedding: 100 CC0 SFX by rubberduck
+  https://opengameart.org/content/100-cc0-sfx
+- A knock on wood: 100 CC0 Metal and Wood SFX by rubberduck
+  https://opengameart.org/content/100-cc0-metal-and-wood-sfx
+- Splashes, running water and lapping: 40 CC0 Water, Splash and Slime SFX by rubberduck
+  https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+- Bubbles: Bubble Sound Effects by BMacZero
+  https://opengameart.org/content/bubble-sound-effects
+- Pops: 3 Pop Sounds by wubitog
+  https://opengameart.org/content/3-pop-sounds
+- Crunches: 7 Eating Crunches by StarNinjas
+  https://opengameart.org/content/7-eating-crunches
+- Swishes: Swishes Sound Pack by artisticdude
+  https://opengameart.org/content/swishes-sound-pack
