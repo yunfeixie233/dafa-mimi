@@ -1,0 +1,10 @@
+The ginger cat that visits the cage (cat/cat.bin) is made from:
+
+"Realistic Kitten", from the free 3D models of Mint, CC0 1.0 Universal
+https://mint.gg/free-3d-models/realistic-kitten
+
+Changed for the game: a ginger coat instead of the brown one, stripes on the back
+and the sides, smaller pictures, and joints, which the original does not have.
+
+CC0: https://creativecommons.org/publicdomain/zero/1.0/
+Checked on 31 December 2026. No attribution is required.
